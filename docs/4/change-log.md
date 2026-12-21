@@ -6,7 +6,7 @@ title: v4 Change Log
 
 This page lists changes which have happened between releases.
 
-## InspIRCd 4.12.1
+### InspIRCd 4.12.1
 
 **This version of InspIRCd was released on 2026-09-26.**
 
@@ -20,7 +20,7 @@ This page lists changes which have happened between releases.
 
 * Updated the vendored libraries.
 
-## InspIRCd 4.12.0
+### InspIRCd 4.12.0
 
 **This version of InspIRCd was released on 2026-09-05.**
 
@@ -90,7 +90,7 @@ This page lists changes which have happened between releases.
 
 * Updated the Windows dependencies.
 
-## InspIRCd 4.11.0
+### InspIRCd 4.11.0
 
 **This version of InspIRCd was released on 2026-06-06.**
 
@@ -132,7 +132,7 @@ This page lists changes which have happened between releases.
 
 - Updated the Windows dependencies.
 
-## InspIRCd 4.10.1
+### InspIRCd 4.10.1
 
 **This version of InspIRCd was released on 2026-04-11.**
 
@@ -142,7 +142,7 @@ This page lists changes which have happened between releases.
 
 - Whitelisted the `+channel-context` tag in the ircv3_ctctags module.
 
-## InspIRCd 4.10.0
+### InspIRCd 4.10.0
 
 **This version of InspIRCd was released on 2026-04-04.**
 
