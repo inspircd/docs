@@ -74,7 +74,8 @@ details: |+
 
   Value | Description
   ----- | -----------
-  all   | Listen for TCP connections and (if supported) SCTP connections.
+  all   | Listen for MPTCP connections (or TCP if MPTCP is not supported) and SCTP connections (if supported).
+  mptcp | Listen for MPTCP connections.
   tcp   | Listen for TCP connections.
   sctp  | Listen for SCTP connections.
 

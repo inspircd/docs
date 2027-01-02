@@ -17,7 +17,7 @@ exclude_docs: |
   **/_*
 extra:
   releases:
-    v4: 4.12.1
+    v4: 4.13.0
 markdown_extensions:
     - admonition
     - extra

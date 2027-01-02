@@ -6,6 +6,22 @@ title: v4 Change Log
 
 This page lists changes which have happened between releases.
 
+### InspIRCd 4.13.0
+
+**This version of InspIRCd was released on 2027-01-02.**
+
+* Fixed the old SSL API erroneously returning nullptr instead of an empty string for non-SSL sockets.
+
+* Added support for multipath TCP on systems that support it.
+
+* Fixed erroneously sending tags on the ACK message that confirms they are enabled.
+
+* [Fixed users being able to bypass privilege checks for server commands](/security/2027-01).
+
+* Updated the default TLS groups used by ssl_openssl to remove NIST-deprecated groups.
+
+* Updated the vendored libraries.
+
 ### InspIRCd 4.12.1
 
 **This version of InspIRCd was released on 2026-09-26.**
